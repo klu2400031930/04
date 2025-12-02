@@ -1,0 +1,17 @@
+﻿
+> kl-timetable-pwa@0.0.0 lint
+> eslint .
+
+
+C:\Users\Hp\Downloads\TimeTablekl-main\TimeTablekl-main\src\pages\Attendance.jsx
+   37:6  warning  React Hook useEffect has a missing dependency: 'targetPercentage'. Either include it or remove the dependency array. You can also replace multiple useState variables with useReducer if 'setTargetInput' needs the current value of 'targetPercentage'  react-hooks/exhaustive-deps
+  192:6  warning  React Hook useEffect has missing dependencies: 'attendanceData.length' and 'friendCredentials'. Either include them or remove the dependency array                                                                                                       react-hooks/exhaustive-deps
+
+C:\Users\Hp\Downloads\TimeTablekl-main\TimeTablekl-main\src\pages\Home.jsx
+  167:6  warning  React Hook useEffect has missing dependencies: 'current', 'timetable', and 'todaySubjects.length'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\Hp\Downloads\TimeTablekl-main\TimeTablekl-main\src\pages\TimetableView.jsx
+  40:6  warning  React Hook useEffect has a missing dependency: 'timetable'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Γ£û 4 problems (0 errors, 4 warnings)
+
